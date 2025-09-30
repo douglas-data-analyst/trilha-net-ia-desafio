@@ -59,9 +59,9 @@ Quero aplicar esses conhecimentos em:
 ## 📝 Diário de Bordo
    Detalhei cada etapa do meu aprendizado nos arquivos abaixo, incluindo erros que cometi e como os resolvi.
 
-### [Meus Experimentos com Speech Studio](./notes/speech-studio-notes.md)
-### [Análises com Language Studio](./notes/language-studio-notes.md)  
-### [Desafio do Agente de Voz](./notes/real-time-voice-agent-notes.md)
+### [Meus Experimentos com Speech Studio](./Notes/speech-studio-notes.md)
+### [Análises com Language Studio](./Notes/language-studio-notes.md)  
+### [Desafio do Agente de Voz](./Notes/real-time-voice-agent-notes.md)
 
 ---
 
